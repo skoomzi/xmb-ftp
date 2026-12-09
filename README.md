@@ -1,3 +1,7 @@
+> **AI Usage Disclosure:** At the time of writing, most of the code and documentation were written by Claude
+> (Anthropic's Claude Code, Opus 5.5) at the maintainer's discretion. The maintainer reviewed changes and tested
+> every version on a real PSP-3001.
+
 # XMB FTP
 
 An FTP server for the PSP's memory stick, as an XMB plugin (`SEPLUGINS/pspftpd.prx`, 1.0.0), for a
