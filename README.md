@@ -72,7 +72,7 @@ on (ARK skips plugins), then set the `pspftpd` line in `SEPLUGINS/PLUGINS.TXT` t
 
 ## License
 
-MIT: see [LICENSE](LICENSE). The byte patterns `xmbitem.c` uses to find vshmain's functions are the ones
+CC0 1.0 Universal (public domain dedication): see [LICENSE](LICENSE). No permission or credit needed. The byte patterns `xmbitem.c` uses to find vshmain's functions are the ones
 ARK-4's xmbctrl uses; `tools/rco.py`'s RLZ decoder was written from a description of BenHur's libLZR. The
 icon tools work on copies of Sony's own resource files, which are not part of this repository and stay on
 your own PSP.
