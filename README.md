@@ -11,12 +11,6 @@ address, the client and its last action). After an error, X tries again. O stops
 closes once it is fully off. Anonymous login, passive mode, the memory stick's root is the FTP root, one
 client at a time.
 
-Standalone: split out of the PSP FTP app's folder (`D:\Projects\pspcal\pspftp`) on 2026-12-08. `ftp_core.[ch]`
-is a copy of that app's FTP protocol code: keep the two in step. The app is no longer on the PSP: everything
-the plugin uses lives in `SEPLUGINS`: the plugin itself and its folder `SEPLUGINS/xmb-ftp/` (step logs
-`ftpd.txt` / `ftpd_prev.txt`, `icon.rco`, `sysconf.rco`, boot marker `icon.try`, and the copies of the XMB's
-own `topmenu_icon.rco` / `sysconf_plugin.rco` that it makes on its first start, for the icon tools).
-
 ## Build, install, test
 
 | What | How |
