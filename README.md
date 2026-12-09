@@ -70,6 +70,13 @@ on (ARK skips plugins), then set the `pspftpd` line in `SEPLUGINS/PLUGINS.TXT` t
   hold the page open (0.6.9). Its 100 ms update timer stops at O, so text set after that must be set directly.
 - **Button symbols in XMB text** are plain Unicode: △ (U+25B3), ◀ ▶ draw as the buttons (0.6.6 test).
 
+## License
+
+MIT: see [LICENSE](LICENSE). The byte patterns `xmbitem.c` uses to find vshmain's functions are the ones
+ARK-4's xmbctrl uses; `tools/rco.py`'s RLZ decoder was written from a description of BenHur's libLZR. The
+icon tools work on copies of Sony's own resource files, which are not part of this repository and stay on
+your own PSP.
+
 ## History
 
 Versions 0.3.0-0.7.1 were built in the PSP FTP app's folder (`pspftp/vsh`); the app's own versions are in
