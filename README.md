@@ -71,6 +71,9 @@ Sony's own resource files, which are not part of this repository and stay on you
 
 ## Credits
 
+- **PSP-FTPD** by PSPKrazy and Raf, later versions by Zx-81
+  ([PSP-Archive/PSP-FTPD](https://github.com/PSP-Archive/PSP-FTPD)), an FTP server app for the PSP: a source of
+  inspiration. No PSP-FTPD code is included.
 - **ARK-4's XmbControl** by Total_Noob, Frostegater and codestation
   ([PSP-Archive/ARK-4](https://github.com/PSP-Archive/ARK-4), `extras/modules/xmbctrl`, GPL-3.0):
   `xmbitem.c` finds vshmain's AddVshItem call and ExecuteAction with the same byte patterns XmbControl uses

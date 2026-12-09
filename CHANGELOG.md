@@ -1,8 +1,5 @@
 # Changelog
 
-Versions 0.3.0-0.7.1 were built in the PSP FTP app's folder (`pspftp/vsh`); the app's own versions are in
-its README.
-
 | Version | Result |
 |---|---|
 | 0.3.0 | FTP protocol moved to `ftp_core.c` (app unchanged in behaviour, PC test passes). New XMB plugin `vsh/pspftpd.prx`: L+R+SQUARE on/off, saved network settings or the XMB's connection, status at the bottom of the XMB, step log `ftpd.txt`. Built and checked (imports, printf); **works on the PSP** (2026-12-08: FTP ON from the XMB, joined setting 1, 1 MB up ~230 KB/s / down ~210 KB/s, identical read-back) |
