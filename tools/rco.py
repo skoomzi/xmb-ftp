@@ -34,7 +34,8 @@ HEADER_SIZE = 0xA4
 # ---------------------------------------------------------------------------------------------
 # RLZ / LZR decoder
 #
-# Written from a description of the decoder in libLZR by BenHur (PSP-Archive/libLZR, CC BY-SA 3.0),
+# Credit: libLZR by BenHur (https://github.com/PSP-Archive/libLZR, CC BY-SA 3.0). This decoder was
+# written from a step-by-step description of libLZR's decoder (no libLZR code is included),
 # which mirrors Sony's: one 2800-byte probability array whose regions overlap, so the index
 # arithmetic below must stay exactly as it is.
 # ---------------------------------------------------------------------------------------------

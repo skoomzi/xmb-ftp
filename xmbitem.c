@@ -12,7 +12,9 @@
  * vshmain after our handler and re-points the ExecuteAction call sites at its own code, so ExecuteAction
  * and GetText are hooked at their start (the first two instructions move to a trampoline). AddVshItem
  * stays a call-site hook: xmbctrl takes over whatever that call points at, so it chains either way.
- * The byte patterns that find the sites are the ones ARK-4's xmbctrl uses (vshmain 6.60/6.61).
+ * Credit: the byte patterns that find the sites (vshmain 6.60/6.61) and the item record's layout are
+ * XmbControl's, by Total_Noob, Frostegater and codestation (ARK-4, extras/modules/xmbctrl,
+ * https://github.com/PSP-Archive/ARK-4, GPL-3.0). No XmbControl code is included.
  *
  * If ExecuteAction, GetText or the AddVshItem call isn't found, nothing is patched and the item isn't
  * added. What happened is kept in RAM and written to ftpd.txt by the control thread (no file I/O in the
